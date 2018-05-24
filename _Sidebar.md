@@ -7,4 +7,4 @@
   - [**Create pull request**](/G-Explorer/earth-ui/wiki/Create-pull-request)
   - [**Create issue**](/G-Explorer/earth-ui/wiki/Create-issue)
 - Release
-  - [**Release version workflow**](/G-Explorer/earth-ui/wiki/Release-version-workflow)
+  - [**Release workflow**](/G-Explorer/earth-ui/wiki/Release-workflow)
