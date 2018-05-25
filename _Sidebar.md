@@ -4,7 +4,7 @@
   - [**Code convention**](/G-Explorer/earth-ui/wiki/Code-convention)
   - [**Write documentation and demo**](/G-Explorer/earth-ui/wiki/Write-documentation-and-demo)
 - Github contributing
-  - [**Contributing workflow**](/G-Explorer/earth-ui/wiki/Contributing-contributing)
+  - [**Contributing workflow**](/G-Explorer/earth-ui/wiki/Contributing-workflow)
   - [**Create pull request**](/G-Explorer/earth-ui/wiki/Create-pull-request)
   - [**Create issue**](/G-Explorer/earth-ui/wiki/Create-issue)
 - Release
