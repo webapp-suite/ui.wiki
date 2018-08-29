@@ -15,6 +15,7 @@ customized rules:
 
 ```json
 "rules": {
+  "jsx-quotes": ["error", "prefer-double"],
   "react/jsx-no-bind": 0
 }
 ```
