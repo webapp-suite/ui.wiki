@@ -55,6 +55,12 @@ git cz
 
 ```sh
 git push origin --tags
+
+# If you have changed CHANGELOG.md, you should follow those commands at first
+git tag -d vx.x.x # delete local latest tag
+git push origin --delete tag vx.x.x # delete remote latest tag
+git tag -a vx.x.x -m 'chore(release): x.x.x' # patch latest tag
+git push origin --tags 
 ```
 
 # 4. Publish package
