@@ -54,7 +54,7 @@ git cz
 # 3. Push tags to remote repository
 
 ```sh
-git push --follow-tags
+git push origin --tags
 ```
 
 # 4. Publish package
