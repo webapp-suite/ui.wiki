@@ -1,11 +1,12 @@
-- [**Home**](/G-Explorer/earth-ui/wiki)
+- [**Home**](/cosmos-x/earth-ui/wiki)
 - Development
-  - [**Local development**](/G-Explorer/earth-ui/wiki/Local-development)
-  - [**Code convention**](/G-Explorer/earth-ui/wiki/Code-convention)
-  - [**Write documentation and demo**](/G-Explorer/earth-ui/wiki/Write-documentation-and-demo)
+  - [**Local development**](/cosmos-x/earth-ui/wiki/Local-development)
+  - [**Code convention**](/cosmos-x/earth-ui/wiki/Code-convention)
+  - [**Write documentation and demo**](/cosmos-x/earth-ui/wiki/Write-documentation-and-demo)
+  - [**Component checklist**](/cosmos-x/earth-ui/wiki/Component-checklist)
 - Github contributing
-  - [**Contributing workflow**](/G-Explorer/earth-ui/wiki/Contributing-workflow)
-  - [**Create pull request**](/G-Explorer/earth-ui/wiki/Create-pull-request)
-  - [**Create issue**](/G-Explorer/earth-ui/wiki/Create-issue)
+  - [**Contributing workflow**](/cosmos-x/earth-ui/wiki/Contributing-workflow)
+  - [**Create pull request**](/cosmos-x/earth-ui/wiki/Create-pull-request)
+  - [**Create issue**](/cosmos-x/earth-ui/wiki/Create-issue)
 - Release
-  - [**Release workflow**](/G-Explorer/earth-ui/wiki/Release-workflow)
+  - [**Release workflow**](/cosmos-x/earth-ui/wiki/Release-workflow)
